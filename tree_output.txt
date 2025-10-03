@@ -1,0 +1,651 @@
+Folder PATH listing for volume Windows
+Volume serial number is 66A3-C284
+C:.
+|   .DS_Store
+|   blog-details.html
+|   blog.html
+|   checkout.html
+|   contact.html
+|   index.html
+|   main.html
+|   product-details.html
+|   shop-cart.html
+|   shop.html
+|   tree_output.txt
+|
++---css
+|       bootstrap.min.css
+|       elegant-icons.css
+|       font-awesome.min.css
+|       jquery-ui.min.css
+|       magnific-popup.css
+|       owl.carousel.min.css
+|       slicknav.min.css
+|       style.css
+|       
++---fonts
+|       ElegantIcons.eot
+|       ElegantIcons.svg
+|       ElegantIcons.ttf
+|       ElegantIcons.woff
+|       fontawesome-webfont.eot
+|       fontawesome-webfont.svg
+|       fontawesome-webfont.ttf
+|       fontawesome-webfont.woff
+|       fontawesome-webfont.woff2
+|       FontAwesome.otf
+|       
++---img
+|   |   discount.jpg
+|   |   logo.png
+|   |   
+|   +---banner
+|   |       banner-1.jpg
+|   |       banner-2.jpg
+|   |       banner-3.jpg
+|   |       
+|   +---blog
+|   |   |   blog-1.jpg
+|   |   |   blog-10.jpg
+|   |   |   blog-2.jpg
+|   |   |   blog-3.jpg
+|   |   |   blog-4.jpg
+|   |   |   blog-5.jpg
+|   |   |   blog-6.jpg
+|   |   |   blog-7.jpg
+|   |   |   blog-8.jpg
+|   |   |   blog-9.jpg
+|   |   |   
+|   |   +---details
+|   |   |       blog-details.jpg
+|   |   |       comment-1.jpg
+|   |   |       comment-2.jpg
+|   |   |       comment-3.jpg
+|   |   |       
+|   |   \---sidebar
+|   |           fp-1.jpg
+|   |           fp-2.jpg
+|   |           fp-3.jpg
+|   |           
+|   +---categories
+|   |       category-1.jpg
+|   |       category-2.jpg
+|   |       category-3.jpg
+|   |       category-4.jpg
+|   |       category-5.jpg
+|   |       
+|   +---instagram
+|   |       insta-1.jpg
+|   |       insta-2.jpg
+|   |       insta-3.jpg
+|   |       insta-4.jpg
+|   |       insta-5.jpg
+|   |       insta-6.jpg
+|   |       
+|   +---payment
+|   |       payment-1.png
+|   |       payment-2.png
+|   |       payment-3.png
+|   |       payment-4.png
+|   |       payment-5.png
+|   |       
+|   +---product
+|   |   |   product-1.jpg
+|   |   |   product-2.jpg
+|   |   |   product-3.jpg
+|   |   |   product-4.jpg
+|   |   |   product-5.jpg
+|   |   |   product-6.jpg
+|   |   |   product-7.jpg
+|   |   |   product-8.jpg
+|   |   |   
+|   |   +---details
+|   |   |       product-1.jpg
+|   |   |       product-2.jpg
+|   |   |       product-3.jpg
+|   |   |       product-4.jpg
+|   |   |       thumb-1.jpg
+|   |   |       thumb-2.jpg
+|   |   |       thumb-3.jpg
+|   |   |       thumb-4.jpg
+|   |   |       
+|   |   \---related
+|   |           rp-1.jpg
+|   |           rp-2.jpg
+|   |           rp-3.jpg
+|   |           rp-4.jpg
+|   |           
+|   +---shop
+|   |       shop-1.jpg
+|   |       shop-2.jpg
+|   |       shop-3.jpg
+|   |       shop-4.jpg
+|   |       shop-5.jpg
+|   |       shop-6.jpg
+|   |       shop-7.jpg
+|   |       shop-8.jpg
+|   |       shop-9.jpg
+|   |       
+|   +---shop-cart
+|   |       cp-1.jpg
+|   |       cp-2.jpg
+|   |       cp-3.jpg
+|   |       cp-4.jpg
+|   |       
+|   \---trend
+|           bs-1.jpg
+|           bs-2.jpg
+|           bs-3.jpg
+|           f-1.jpg
+|           f-2.jpg
+|           f-3.jpg
+|           ht-1.jpg
+|           ht-2.jpg
+|           ht-3.jpg
+|           
++---js
+|       bootstrap.min.js
+|       jquery-3.3.1.min.js
+|       jquery-ui.min.js
+|       jquery.countdown.min.js
+|       jquery.magnific-popup.min.js
+|       jquery.nicescroll.min.js
+|       jquery.slicknav.js
+|       main.js
+|       mixitup.min.js
+|       owl.carousel.min.js
+|       
++---sass
+|       style.scss
+|       _base.scss
+|       _blog-details.scss
+|       _blog-sidebar.scss
+|       _blog.scss
+|       _breadcrumb.scss
+|       _categories.scss
+|       _checkout.scss
+|       _contact.scss
+|       _footer.scss
+|       _header.scss
+|       _home-page.scss
+|       _mixins.scss
+|       _product-details.scss
+|       _product.scss
+|       _responsive.scss
+|       _shop-cart.scss
+|       _shop.scss
+|       _variable.scss
+|       
+\---Source
+    +---barfiller-master
+    |   |   index.html
+    |   |   README.md
+    |   |   
+    |   +---css
+    |   |       barfiller.css
+    |   |       
+    |   \---js
+    |           jquery.barfiller.js
+    |           
+    +---bootstrap-4.2.1-dist
+    |   +---css
+    |   |       bootstrap-grid.css
+    |   |       bootstrap-grid.css.map
+    |   |       bootstrap-grid.min.css
+    |   |       bootstrap-grid.min.css.map
+    |   |       bootstrap-reboot.css
+    |   |       bootstrap-reboot.css.map
+    |   |       bootstrap-reboot.min.css
+    |   |       bootstrap-reboot.min.css.map
+    |   |       bootstrap.css
+    |   |       bootstrap.css.map
+    |   |       bootstrap.min.css
+    |   |       bootstrap.min.css.map
+    |   |       
+    |   \---js
+    |           bootstrap.bundle.js
+    |           bootstrap.bundle.js.map
+    |           bootstrap.bundle.min.js
+    |           bootstrap.bundle.min.js.map
+    |           bootstrap.js
+    |           bootstrap.js.map
+    |           bootstrap.min.js
+    |           bootstrap.min.js.map
+    |           
+    +---font-awesome-4.7.0
+    |   |   HELP-US-OUT.txt
+    |   |   
+    |   +---css
+    |   |       font-awesome.css
+    |   |       font-awesome.min.css
+    |   |       
+    |   +---fonts
+    |   |       fontawesome-webfont.eot
+    |   |       fontawesome-webfont.svg
+    |   |       fontawesome-webfont.ttf
+    |   |       fontawesome-webfont.woff
+    |   |       fontawesome-webfont.woff2
+    |   |       FontAwesome.otf
+    |   |       
+    |   +---less
+    |   |       animated.less
+    |   |       bordered-pulled.less
+    |   |       core.less
+    |   |       fixed-width.less
+    |   |       font-awesome.less
+    |   |       icons.less
+    |   |       larger.less
+    |   |       list.less
+    |   |       mixins.less
+    |   |       path.less
+    |   |       rotated-flipped.less
+    |   |       screen-reader.less
+    |   |       stacked.less
+    |   |       variables.less
+    |   |       
+    |   \---scss
+    |           font-awesome.scss
+    |           _animated.scss
+    |           _bordered-pulled.scss
+    |           _core.scss
+    |           _fixed-width.scss
+    |           _icons.scss
+    |           _larger.scss
+    |           _list.scss
+    |           _mixins.scss
+    |           _path.scss
+    |           _rotated-flipped.scss
+    |           _screen-reader.scss
+    |           _stacked.scss
+    |           _variables.scss
+    |           
+    +---jQuery.countdown-master
+    |   \---jQuery.countdown-master
+    |       |   .bowerrc
+    |       |   .gitignore
+    |       |   .jshintignore
+    |       |   .jshintrc
+    |       |   .travis.yml
+    |       |   bower.json
+    |       |   countdown.jquery.json
+    |       |   Gruntfile.js
+    |       |   karma.conf.js
+    |       |   LICENSE.md
+    |       |   package.json
+    |       |   README.md
+    |       |   
+    |       +---dist
+    |       |       jquery.countdown.js
+    |       |       jquery.countdown.min.js
+    |       |       
+    |       +---src
+    |       |       .jshintrc
+    |       |       countdown.js
+    |       |       
+    |       \---test
+    |           |   qunit.config.js
+    |           |   scenarios.json
+    |           |   
+    |           +---integration
+    |           |       karma.conf.js
+    |           |       requirejs.config.js
+    |           |       requirejs_test.js
+    |           |       
+    |           \---unit
+    |                   date_casting_test.js
+    |                   event_test.js
+    |                   functionality_test.js
+    |                   math_test.js
+    |                   sanity_test.js
+    |                   strftime_test.js
+    |                   
+    +---Magnific-Popup-master
+    |   |   .gitignore
+    |   |   .jshintrc
+    |   |   .travis.yml
+    |   |   bower.json
+    |   |   composer.json
+    |   |   Gruntfile.js
+    |   |   LICENSE
+    |   |   magnific-popup.jquery.json
+    |   |   package.json
+    |   |   README.md
+    |   |   
+    |   +---dist
+    |   |       jquery.magnific-popup.js
+    |   |       jquery.magnific-popup.min.js
+    |   |       magnific-popup.css
+    |   |       
+    |   +---libs
+    |   |   |   jquery-loader.js
+    |   |   |   
+    |   |   +---jquery
+    |   |   |       jquery.js
+    |   |   |       
+    |   |   \---qunit
+    |   |           qunit.css
+    |   |           qunit.js
+    |   |           
+    |   +---src
+    |   |   +---css
+    |   |   |       main.scss
+    |   |   |       _settings.scss
+    |   |   |       
+    |   |   \---js
+    |   |           ajax.js
+    |   |           core.js
+    |   |           gallery.js
+    |   |           iframe.js
+    |   |           image.js
+    |   |           inline.js
+    |   |           retina.js
+    |   |           zoom.js
+    |   |           
+    |   \---website
+    |       |   documentation.md
+    |       |   index.html
+    |       |   wordpress.html
+    |       |   
+    |       +---site-assets
+    |       |   |   site.css
+    |       |   |   
+    |       |   \---ajax
+    |       |           test-ajax-2.html
+    |       |           test-ajax.html
+    |       |           
+    |       +---third-party-libs
+    |       |       jquery.js
+    |       |       jquery.min.js
+    |       |       uglify.js
+    |       |       zepto.js
+    |       |       zepto.min.js
+    |       |       
+    |       +---_includes
+    |       |       analytics.html
+    |       |       build-tool.html
+    |       |       examples.html
+    |       |       logo.html
+    |       |       signup.html
+    |       |       
+    |       \---_layouts
+    |               default.html
+    |               
+    +---OwlCarousel2-2.3.4
+    |   |   .gitattributes
+    |   |   .gitignore
+    |   |   .travis.yml
+    |   |   bower.json
+    |   |   CONTRIBUTING.md
+    |   |   Gruntfile.js
+    |   |   ISSUE_TEMPLATE.md
+    |   |   LICENSE
+    |   |   package-lock.json
+    |   |   package.json
+    |   |   README.md
+    |   |   ROADMAP.md
+    |   |   _config.json
+    |   |   
+    |   +---dist
+    |   |   |   LICENSE
+    |   |   |   owl.carousel.js
+    |   |   |   owl.carousel.min.js
+    |   |   |   README.md
+    |   |   |   
+    |   |   \---assets
+    |   |           ajax-loader.gif
+    |   |           owl.carousel.css
+    |   |           owl.carousel.min.css
+    |   |           owl.theme.default.css
+    |   |           owl.theme.default.min.css
+    |   |           owl.theme.green.css
+    |   |           owl.theme.green.min.css
+    |   |           owl.video.play.png
+    |   |           
+    |   +---docs
+    |   |   |   index.html
+    |   |   |   
+    |   |   +---assets
+    |   |   |   +---css
+    |   |   |   |       animate.css
+    |   |   |   |       docs.theme.min.css
+    |   |   |   |       
+    |   |   |   +---img
+    |   |   |   |       bird_blue_32.png
+    |   |   |   |       download.png
+    |   |   |   |       feature-drag.png
+    |   |   |   |       feature-modern.png
+    |   |   |   |       feature-module.png
+    |   |   |   |       feature-options.png
+    |   |   |   |       feature-responsive.png
+    |   |   |   |       feature-zombie.png
+    |   |   |   |       owl-logo.png
+    |   |   |   |       twitter_25.png
+    |   |   |   |       
+    |   |   |   +---js
+    |   |   |   |       app.js
+    |   |   |   |       foundation.min.js
+    |   |   |   |       
+    |   |   |   +---owlcarousel
+    |   |   |   |   |   owl.carousel.js
+    |   |   |   |   |   owl.carousel.min.js
+    |   |   |   |   |   README.md
+    |   |   |   |   |   
+    |   |   |   |   \---assets
+    |   |   |   |           ajax-loader.gif
+    |   |   |   |           owl.carousel.css
+    |   |   |   |           owl.carousel.min.css
+    |   |   |   |           owl.theme.default.css
+    |   |   |   |           owl.theme.default.min.css
+    |   |   |   |           owl.theme.green.css
+    |   |   |   |           owl.theme.green.min.css
+    |   |   |   |           owl.video.play.png
+    |   |   |   |           
+    |   |   |   \---vendors
+    |   |   |           foundation.min.js
+    |   |   |           highlight.js
+    |   |   |           jquery.min.js
+    |   |   |           jquery.min.map
+    |   |   |           jquery.mousewheel.min.js
+    |   |   |           
+    |   |   +---demos
+    |   |   |       animate.html
+    |   |   |       autoheight.html
+    |   |   |       autoplay.html
+    |   |   |       autowidth.html
+    |   |   |       basic.html
+    |   |   |       center.html
+    |   |   |       demos.html
+    |   |   |       events.html
+    |   |   |       lazyLoad.html
+    |   |   |       merge.html
+    |   |   |       mousewheel.html
+    |   |   |       responsive.html
+    |   |   |       rtl.html
+    |   |   |       stagepadding.html
+    |   |   |       test.html
+    |   |   |       urlhashnav.html
+    |   |   |       video.html
+    |   |   |       
+    |   |   \---docs
+    |   |           api-classes.html
+    |   |           api-events.html
+    |   |           api-options.html
+    |   |           dev-buildin-plugins.html
+    |   |           dev-external.html
+    |   |           dev-plugin-api.html
+    |   |           dev-styles.html
+    |   |           started-faq.html
+    |   |           started-installation.html
+    |   |           started-welcome.html
+    |   |           support-changelog.html
+    |   |           support-contact.html
+    |   |           support-contributing.html
+    |   |           
+    |   +---docs_src
+    |   |   +---assets
+    |   |   |   +---css
+    |   |   |   |       animate.css
+    |   |   |   |       
+    |   |   |   +---img
+    |   |   |   |       bird_blue_32.png
+    |   |   |   |       download.png
+    |   |   |   |       feature-drag.png
+    |   |   |   |       feature-modern.png
+    |   |   |   |       feature-module.png
+    |   |   |   |       feature-options.png
+    |   |   |   |       feature-responsive.png
+    |   |   |   |       feature-zombie.png
+    |   |   |   |       owl-logo.png
+    |   |   |   |       twitter_25.png
+    |   |   |   |       
+    |   |   |   +---js
+    |   |   |   |       app.js
+    |   |   |   |       foundation.min.js
+    |   |   |   |       
+    |   |   |   +---scss
+    |   |   |   |       custom.scss
+    |   |   |   |       demos.scss
+    |   |   |   |       docs.scss
+    |   |   |   |       docs.theme.scss
+    |   |   |   |       highlight.scss
+    |   |   |   |       _settings.scss
+    |   |   |   |       
+    |   |   |   \---vendors
+    |   |   |           foundation.min.js
+    |   |   |           highlight.js
+    |   |   |           jquery.min.js
+    |   |   |           jquery.min.map
+    |   |   |           jquery.mousewheel.min.js
+    |   |   |           
+    |   |   +---data
+    |   |   |       classes.json
+    |   |   |       events.json
+    |   |   |       features.json
+    |   |   |       options.json
+    |   |   |       
+    |   |   +---helpers
+    |   |   |       modulo.js
+    |   |   |       test.js
+    |   |   |       
+    |   |   \---templates
+    |   |       +---layouts
+    |   |       |       demos.hbs
+    |   |       |       docs.hbs
+    |   |       |       home.hbs
+    |   |       |       
+    |   |       +---pages
+    |   |       |   |   index.hbs
+    |   |       |   |   
+    |   |       |   +---demos
+    |   |       |   |       animate.hbs
+    |   |       |   |       autoheight.hbs
+    |   |       |   |       autoplay.hbs
+    |   |       |   |       autowidth.hbs
+    |   |       |   |       basic.hbs
+    |   |       |   |       center.hbs
+    |   |       |   |       demos.hbs
+    |   |       |   |       events.hbs
+    |   |       |   |       lazyLoad.hbs
+    |   |       |   |       merge.hbs
+    |   |       |   |       mousewheel.hbs
+    |   |       |   |       responsive.hbs
+    |   |       |   |       rtl.hbs
+    |   |       |   |       stagepadding.hbs
+    |   |       |   |       test.hbs
+    |   |       |   |       urlhashnav.hbs
+    |   |       |   |       video.hbs
+    |   |       |   |       
+    |   |       |   \---docs
+    |   |       |           api-classes.hbs
+    |   |       |           api-events.hbs
+    |   |       |           api-options.hbs
+    |   |       |           dev-buildin-plugins.hbs
+    |   |       |           dev-external.hbs
+    |   |       |           dev-plugin-api.hbs
+    |   |       |           dev-styles.hbs
+    |   |       |           started-faq.hbs
+    |   |       |           started-installation.hbs
+    |   |       |           started-welcome.hbs
+    |   |       |           support-changelog.hbs
+    |   |       |           support-contact.hbs
+    |   |       |           support-contributing.hbs
+    |   |       |           
+    |   |       \---partials
+    |   |               footer.hbs
+    |   |               head.hbs
+    |   |               header.hbs
+    |   |               home-carousel.hbs
+    |   |               home-features.hbs
+    |   |               home-hero.hbs
+    |   |               home-teaser-text.hbs
+    |   |               javascripts.hbs
+    |   |               releated-docs.hbs
+    |   |               sidenav-docs.hbs
+    |   |               title.hbs
+    |   |               vendors.hbs
+    |   |               
+    |   +---src
+    |   |   +---img
+    |   |   |       ajax-loader.gif
+    |   |   |       owl.video.play.png
+    |   |   |       
+    |   |   +---js
+    |   |   |       .jscsrc
+    |   |   |       .jshintrc
+    |   |   |       owl.animate.js
+    |   |   |       owl.autoheight.js
+    |   |   |       owl.autoplay.js
+    |   |   |       owl.autorefresh.js
+    |   |   |       owl.carousel.js
+    |   |   |       owl.hash.js
+    |   |   |       owl.lazyload.js
+    |   |   |       owl.navigation.js
+    |   |   |       owl.support.js
+    |   |   |       owl.support.modernizr.js
+    |   |   |       owl.video.js
+    |   |   |       
+    |   |   \---scss
+    |   |           owl.carousel.scss
+    |   |           owl.theme.default.scss
+    |   |           owl.theme.green.scss
+    |   |           _animate.scss
+    |   |           _autoheight.scss
+    |   |           _core.scss
+    |   |           _lazyload.scss
+    |   |           _theme.default.scss
+    |   |           _theme.green.scss
+    |   |           _theme.scss
+    |   |           _video.scss
+    |   |           
+    |   \---test
+    |       |   index.html
+    |       |   
+    |       \---unit
+    |               autoplay.js
+    |               core.js
+    |               
+    \---SlickNav-master
+        |   .gitattributes
+        |   .gitignore
+        |   bower.json
+        |   gulpfile.js
+        |   jquery.slicknav.js
+        |   MIT-LICENSE.txt
+        |   package.json
+        |   README.md
+        |   
+        +---demo
+        |       index.html
+        |       style.css
+        |       
+        +---dist
+        |       jquery.slicknav.js
+        |       jquery.slicknav.min.js
+        |       slicknav.css
+        |       slicknav.min.css
+        |       
+        \---scss
+                core.scss
+                slicknav.scss
+                theme.scss
+                
